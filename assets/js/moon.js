@@ -29,9 +29,19 @@
     return Math.round((target - phase) * SYNODIC_MONTH);
   }
 
-  function formatTime(date) {
+  function formatTime(date, tomorrow) {
     if (!date) return "—";
-    return date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    var t = date.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    return tomorrow ? t + " (tomorrow)" : t;
+  }
+
+  // The moon rises/sets ~50 min later each day, so some calendar days have no
+  // rise or no set. In that case show the next day's time instead of a blank.
+  function moonEvent(now, lat, lon, kind) {
+    var today = SunCalc.getMoonTimes(now, lat, lon)[kind];
+    if (today) return formatTime(today, false);
+    var next = new Date(now.getTime() + 24 * 60 * 60 * 1000);
+    return formatTime(SunCalc.getMoonTimes(next, lat, lon)[kind], true);
   }
 
   function setText(id, value) {
@@ -44,15 +54,14 @@
 
     var now = new Date();
     var illum = SunCalc.getMoonIllumination(now);
-    var times = SunCalc.getMoonTimes(now, lat, lon);
 
     var path = document.getElementById("moon-lit-path");
     if (path) path.setAttribute("d", moonLitPathData(illum.phase, 48, 50, 50));
 
     setText("moon-phase-name", phaseName(illum.phase));
     setText("moon-illumination", Math.round(illum.fraction * 100) + "%");
-    setText("moon-moonrise", formatTime(times.rise));
-    setText("moon-moonset", formatTime(times.set));
+    setText("moon-moonrise", moonEvent(now, lat, lon, "rise"));
+    setText("moon-moonset", moonEvent(now, lat, lon, "set"));
 
     var days = daysToNextFullMoon(illum.phase);
     setText("moon-nextfull", days === 0 ? "Today" : days === 1 ? "1 day" : days + " days");
