@@ -1,0 +1,199 @@
+# CONFERENCES & WORKSHOPS — shown on the Conferences page.
+#   heading: the section ("Upcoming", "2025", ...)
+#   tag:     optional label in front, e.g. Speaker, Poster, Co-organiser
+#   title:   the event name;  url: its web page
+#   date:    e.g. July 2026;  where: optional place
+# When an event is over, move its block from Upcoming to that year.
+
+- heading: Upcoming
+  events:
+    - tag: Speaker
+      title: Functional Analysis, Higher Categories and Quantum Field Theory
+      url: https://www.esi.ac.at/events/e618/
+      date: January 2027
+
+    - tag: Speaker
+      title: Quasicrystals in Fundamental Physics
+      url: https://icms.ac.uk/activities/workshop/quasicrystals-in-fundamental-physics/
+      date: July 2026
+      where: ICMS Edinburgh
+
+    - tag: Co-organiser
+      title: Elliptic Objects, von Neumann Algebras, and Functorial Field Theory
+      url: https://sites.google.com/uniroma1.it/enfft/enfft
+      date: July 2026
+      where: Bernoulli Center, Lausanne
+
+    - tag: Speaker
+      title: Global Categorical Symmetries 2026
+      url: https://indico.math.cnrs.fr/event/14721/overview
+      date: June 2026
+      where: Institut Henri Poincaré, Paris
+
+    - tag: Introductory Talk
+      title: Higher Differential Geometry
+      url: https://www.wiko-greifswald.de/en/registrations/higher-differential-geometry/
+      date: May 2026
+      where: Greifswald
+
+    - title: Higher Structures from Symmetries in Quantum Field Theory
+      url: https://www.mfo.de/www/activity/2612
+      date: March 2026
+      where: Mathematisches Forschungsinstitut Oberwolfach
+
+    - tag: Speaker
+      title: Geometric and Category-Theoretic Approaches to Conformal Field Theory
+      url: https://www.birs.ca/events/2026/5-day-workshops/26w5536/schedule
+      date: January 2026
+      where: CMI, Chennai
+
+- heading: '2025'
+  events:
+    - tag: Speaker
+      title: Women at the Intersection of Mathematics and Theoretical Physics
+      url: https://www.icts.res.in/discussion-meeting/WIMP
+      date: December 2025
+      where: ICTS, Bangalore
+
+    - tag: Speaker
+      title: Operator Algebras and Mathematical Physics
+      url: https://icms.ac.uk/activities/workshop/oamp/
+      date: October 2025
+      where: ICMS, Edinburgh
+
+    - tag: Introductory Talk
+      title: 'Higher Structures: Recent Developments and Applications'
+      url: https://www.math.uni-hamburg.de/home/dyckerhoff/HigherStructuresWorkshop2025/
+      date: September 2025
+      where: Universität Hamburg
+
+    - title: Spaces of Tensor Categories
+      url: https://www.icms.org.uk/SpacesofTensorCategories
+      date: July 2025
+      where: ICMS Edinburgh
+
+    - title: Twinned Workshop on Quantum Field Theory and Topological Phases via Homotopy Theory and Operator Algebras
+      url: https://www.mpim-bonn.mpg.de/qft25
+      date: July 2025
+      where: MPI Bonn
+
+    - title: 2025 SCGCS School — Topological Symmetries and Defects in Quantum Field Theory
+      url: https://indico.global/event/9644/overview
+      date: June 2025
+      where: Les Diablerets
+
+    - title: Enveloping Algebras and Geometric Representation Theory
+      url: https://www.mfo.de/occasion/2521/www_view
+      date: May 2025
+      where: Mathematisches Forschungsinstitut Oberwolfach
+
+    - title: Women in (Co)Homology
+      url: https://sites.google.com/view/whaconference/home
+      date: April 2025
+      where: Loughborough University
+
+    - title: Oxford Women and Non-Binary People in Mathematics Day 2025
+      url: https://www.oxwomeninmaths.co.uk/
+      date: March 2025
+      where: University of Oxford (short introductory talk)
+
+    - title: 'Cobordism Categories Masterclass: Building Bridges Between Algebra and Geometry'
+      url: https://www.math.ku.dk/english/calendar/events/cobordism-categories_copy/
+      date: February 2025
+      where: University of Copenhagen
+
+    - title: The 2025 Winter School in Mathematical Physics
+      url: https://indico.cern.ch/event/1369786/
+      date: January 2025
+      where: SwissMAP Research Station, Les Diablerets
+
+- heading: '2024'
+  events:
+    - tag: Speaker
+      title: 'Scottish Talbot on Algebra and Topology: Higher Tensor Categories and their Extensions'
+      url: https://sites.google.com/view/stoat-workshop
+      date: September 2024
+      where: Glenmore, Scotland
+
+    - tag: Poster
+      title: 'GAP Edition XIX: Moduli Spaces and Higher Structures'
+      url: https://www1.mat.uniroma1.it/~fiorenza/GAP-Rome/GAP-XIX-2024-Rome.html
+      date: September 2024
+      where: Rome
+
+    - title: European Talbot 2024
+      url: https://sites.google.com/view/european-talbot/previous-iterations/2024-workshop
+      date: July 2024
+
+    - tag: Short Introductory Talk / Gong Show
+      title: Categorical Symmetries in Quantum Field Theory
+      url: https://www.icms.org.uk/Categoricalsymmetries
+      date: June 2024
+      where: ICMS, Edinburgh
+
+    - title: (∞,n)-Categories and their Applications
+      url: https://sites.google.com/view/inftyncategories
+      date: April 2024
+      where: Utrecht
+
+    - title: Workshop on New Directions in Conformal Field Theory
+      url: https://www.conferences.uni-hamburg.de/event/421/
+      date: March 2024
+      where: Hamburg
+
+    - tag: Speaker
+      title: 'Conformal Field Theory 3 Ways: Integrable, Probabilistic, and Supersymmetric'
+      url: https://indico.cern.ch/event/1225625/
+      date: January 2024
+      where: SwissMAP Research Station, Les Diablerets
+
+    - title: 16th Seminar on Conformal Field Theory
+      url: https://www.mathematik.tu-darmstadt.de/algebra/forschung_algebra/forschungsseminare/seminar_on_conformal_field_theory/cft_seminar_16.en.jsp
+      date: January 2024
+      where: TU Darmstadt
+
+    - tag: Speaker
+      title: AQFTUK Meeting, 18 January 2024
+      url: https://sites.google.com/view/aqftuk/home/meeting-january-2024
+      date: January 2024
+      where: Nottingham
+
+- heading: '2023'
+  events:
+    - title: WPC Theoretical Physics Symposium 2023
+      url: https://indico.desy.de/event/40402/overview
+      date: November 2023
+
+    - title: Conference and Workshop on Categorical Symmetries in Quantum Field Theory
+      url: https://indico.cern.ch/event/1131193/
+      date: August 2023
+      where: SwissMAP Research Station, Les Diablerets, Switzerland
+
+    - title: Conference on Higher Structures in Functorial Field Theory
+      url: https://homepages.uni-regensburg.de/~lum63364/ConferenceFFT/
+      date: August 2023
+      where: Regensburg, Germany
+
+    - title: 'OAS Follow On: Operator Algebras — Subfactors and Applications'
+      url: https://www.newton.ac.uk/event/oasw05/
+      date: June 2023
+
+    - title: Hausdorff School on TQFTs and their Connections to Representation Theory and Mathematical Physics
+      url: https://www.hsm.uni-bonn.de/events/hsm-schools/tqfts-2023/description/
+      date: June 2023
+      where: Bonn, Germany
+
+    - title: Dagger Higher Categories
+      url: http://categorified.net/dagger2023.html
+      date: June 2023
+      where: Zoomland
+
+    - title: A Panorama of Homotopy Theory — A Conference in Honour of Mike Hopkins
+      url: https://www.maths.ox.ac.uk/groups/topology/panorama-homotopy-theory
+      date: June 2023
+      where: Oxford, United Kingdom
+
+    - title: Interactions of Low-Dimensional Topology and Quantum Field Theory
+      url: https://indico.cern.ch/event/1149437/
+      date: May 2023
+      where: SwissMAP Research Station, Les Diablerets, Switzerland

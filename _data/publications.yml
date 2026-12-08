@@ -1,0 +1,49 @@
+# PREPRINTS & PUBLICATIONS — shown on the Prints page.
+#   heading: the subject section
+#   title:   the paper title
+#   details: authors, date, journal... Make a link like this: [André Henriques](https://link)
+#   links:   one line per link, "Label: address"
+# Papers in preparation are in in_preparation.yml.
+
+- heading: Mathematics
+  papers:
+    - title: Complete W*-categories
+      details: With [André Henriques](http://andreghenriques.com) and Dave Penneys. November 2024. Submitted.
+      links:
+        arXiv:2411.01678 [math.OA]: https://arxiv.org/abs/2411.01678
+
+    - title: Dagger n-categories
+      details: With G. Ferrer, B. Hungar, T. Johnson-Freyd, C. Krulewski, L. Müller, D. Penneys, D. Reutter, C. Scheimbauer, L. Stehouwer, and C. Vuppulury. March 2024. Submitted.
+      links:
+        arXiv:2403.01651 [math.CT]: https://arxiv.org/abs/2403.01651
+
+    - title: 'Higher Tensor Categories and their Extensions: Notes from the Scottish Talbot on Algebra and Topology'
+      details: With D. Andrade, J. Bierent, J. Brown, T. Caba, M. Cellot, J. Davies, A. D. Meunier, J. Gröne, B. Haïoun, A. Hofstetter, T. Johnson-Freyd, D. Jordan, T. Kammermeier, P. Kinnear, C. Krulewski, T. Lagiotis, L. Liu, A. Marín Salvador, D. Reutter, L. Riva, I. Romaidis, J. Romo, S. Sanford, M. Tagaris, D. Teixeira, J. van Dyke, M. Vancraeynest, C. Vuppulury, M. Yu, and M. Zetto. September 2025. Contribution to lecture notes.
+      links:
+        arXiv:2509.10636 [math.QA]: https://arxiv.org/abs/2509.10636
+
+- heading: Condensed Matter Theory
+  papers:
+    - title: Revisiting the Topological Classification of Defects in Crystals
+      details: With Anurag Gupta. June 2021.
+      links:
+        arXiv:2106.06699 [math-ph]: https://arxiv.org/abs/2106.06699
+
+    - title: Spectral Form Factors of Clean and Random Quantum Ising Chains
+      details: With Henry Shackleton and Subir Sachdev. Physical Review E, Vol. 101, Iss. 4 — April 2020.
+      links:
+        Physical Review E: https://journals.aps.org/pre/abstract/10.1103/PhysRevE.101.042136
+        arXiv:2001.06732 [cond-mat.str-el]: https://arxiv.org/abs/2001.06732
+
+- heading: Cognitive Science
+  papers:
+    - title: Interpersonal Heart Rate Synchrony Predicts Effective Information Processing in a Naturalistic Group Decision-Making Task
+      details: With K. M. Sharika, Swarag Thaikkandi, and Michael L. Platt. PNAS, Vol. 121, No. 21, May 21 2024. I contributed to the data analysis of time-series using Multidimensional Recurrence Quantification Analysis (MdRQA).
+      links:
+        PNAS: https://www.pnas.org/doi/10.1073/pnas.2313801121
+
+    - title: Subliminal Priming of Effect Increases Sense of Authorship
+      details: With DevPriya Kumar. 6th Annual Conference of Cognitive Science, 10–12 December 2019, BITS Pilani, K. K. Birla Goa Campus. Conference Proceedings, p. 35–38. This was a preliminary study on a small sample, conducted as part of undergraduate psychology coursework and not pursued further by me; related work on sense of agency continues at the Perception Action Cognition Lab, IIT Kanpur.
+      links:
+        Conference proceedings: https://drive.google.com/file/d/13gcTFUNg_2jA3sokOXv2f0U1D8xd-hkS/view
+        Perception Action Cognition Lab, IIT Kanpur: https://sites.google.com/view/devpriya-kumar/home

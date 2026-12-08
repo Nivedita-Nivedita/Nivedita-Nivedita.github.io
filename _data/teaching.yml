@@ -1,0 +1,101 @@
+# TEACHING — shown on the Teaching page, top to bottom.
+#   institution: a heading (the same one can appear more than once)
+#   term:        optional sub-heading, e.g. Hilary Term 2026 (Jan–Mar)
+#   course:      the course. Make a link like this: [Category Theory](https://link)
+#   role:        optional, shown in grey after the course
+
+- institution: University of Oxford
+  terms:
+    - term: Hilary Term 2026 (Jan–Mar)
+      courses:
+        - course: Topology (Part A undergraduate course for Mathematics)
+          role: Tutor for New College
+
+- institution: University of Hamburg
+  terms:
+    - courses:
+        - course: Mini-course on Functional Analytic Tensor Categories, joint with [Adrià Marín Salvador](https://www.adriamarin.com/home), at the Universität Hamburg. The programme and video recordings can be found [here](https://wolke.math.uni-hamburg.de/index.php/s/ANC8Hc334FWkqPj?dir=/&editing=false&openfile=true).
+
+- institution: University of Oxford
+  terms:
+    - term: Trinity Term 2025 (Apr–Jun)
+      courses:
+        - course: Projective Geometry, Number Theory, Group Theory (Part A undergraduate short options for Mathematics)
+          role: TA for Exeter College
+
+        - course: Groups and Group Actions (Preliminary undergraduate course for Mathematics)
+          role: TA for Exeter College
+
+    - term: Hilary Term 2025 (Jan–Mar)
+      courses:
+        - course: Rings and Modules (Part A undergraduate course for Mathematics)
+          role: TA for Exeter College
+
+        - course: Linear Algebra II and Groups and Group Actions (Preliminary undergraduate course for Mathematics)
+          role: TA for Exeter College
+
+    - term: Michaelmas Term 2024 (Oct–Dec)
+      courses:
+        - course: '[Category Theory](https://courses.maths.ox.ac.uk/course/view.php?id=5580) (Part C course, Mathematical Institute)'
+          role: Tutor
+
+        - course: Introduction to University Mathematics and Linear Algebra I (Preliminary undergraduate course for Mathematics and Computer Science)
+          role: TA for Exeter College
+
+    - term: Trinity Term 2024 (Apr–Jun)
+      courses:
+        - course: (Co-)organising Topology Advanced Class — a weekly seminar running in TT2024, Mondays 11:00 a.m., C3-MI. [Plan, references and notes by speakers](https://drive.google.com/file/d/1VFQnqvnEdt_6eVS5U8obOgrkMUzN5n5G/view?usp=share_link)
+
+    - term: Hilary Term 2024 (Jan–Mar)
+      courses:
+        - course: Topology (Part A undergraduate course for Mathematics)
+          role: Tutor for Merton College
+
+        - course: Linear Algebra II (Preliminary undergraduate course for Mathematics)
+          role: TA for Exeter College
+
+    - term: Michaelmas Term 2023 (Oct–Dec)
+      courses:
+        - course: Symmetry and Relativity (3rd year undergraduate course for Physics)
+          role: Tutor for Merton College (Non-Stipendiary Lecturer)
+
+    - term: Trinity Term 2023 (Apr–Jul)
+      courses:
+        - course: Symbolic, Numerical and Graphical Scientific Programming (Graduate course for Mathematical and Theoretical Physics)
+          role: Teaching Assistant
+
+    - term: Hilary Term 2023 (Jan–Mar)
+      courses:
+        - course: 'Physical Basis of Chemistry — Part 3: Kinetic Theory of Gases and Part 4: Magnetism (1st year undergraduate course for Chemistry)'
+          role: Tutor for St Hilda's College and University College
+
+    - term: Michaelmas Term 2022 (Oct–Dec)
+      courses:
+        - course: Algebraic Topology (Graduate course for Mathematics)
+          role: Teaching Assistant
+
+        - course: Mathematical Methods (2nd year undergraduate course for Physics)
+          role: Tutor for Merton College
+
+        - course: 'Physical Basis of Chemistry — Part 1: Classical Mechanics and Part 2: Role of Charges (1st year undergraduate course for Chemistry)'
+          role: Tutor for St Hilda's College and University College
+
+    - term: Hilary Term 2022 (Jan–Mar)
+      courses:
+        - course: Symbolic, Numerical and Graphical Scientific Programming (Graduate course for Mathematical and Theoretical Physics)
+          role: Teaching Assistant
+
+        - course: 'Physical Basis of Chemistry — Part 3: Kinetic Theory of Gases and Part 4: Magnetism (1st year undergraduate course for Chemistry)'
+          role: Tutor for St Hilda's College and University College
+
+    - term: Michaelmas Term 2021 (Oct–Dec)
+      courses:
+        - course: 'Physical Basis of Chemistry — Part 1: Classical Mechanics and Part 2: Role of Charges (1st year undergraduate course for Chemistry)'
+          role: Tutor for St Hilda's College and University College
+
+- institution: Indian Institute of Technology Kanpur
+  terms:
+    - term: 2021–22, Semester II (Jan–May)
+      courses:
+        - course: 'PSO201A: Quantum Physics (2nd year undergraduate course for Physics students and Materials Science and Engineering)'
+          role: Teaching Assistant

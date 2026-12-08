@@ -1,0 +1,18 @@
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; <span id="year"></span> {{ site.title }} &middot; <button type="button" class="link-button" data-open-contact>Contact</button></p>
+  </div>
+</footer>
+
+<dialog id="contact-dialog" class="contact-dialog">
+  <form method="dialog" class="contact-dialog-inner">
+    <button type="submit" class="dialog-close" aria-label="Close">&times;</button>
+    <h2>Get in Touch</h2>
+    <p>The best way to reach me is by email:</p>
+    <p class="contact-email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    <div class="contact-social">
+      <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon-link">{% include icon.html name="linkedin" %}</a>
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon-link">{% include icon.html name="instagram" %}</a>
+    </div>
+  </form>
+</dialog>

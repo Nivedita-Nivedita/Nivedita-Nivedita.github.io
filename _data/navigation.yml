@@ -1,0 +1,27 @@
+# The menu at the top of every page, in order.
+# "id" must match the "nav:" line at the top of that page's file.
+
+- id: home
+  label: Home
+  url: index.html
+- id: research
+  label: Research Interests
+  url: research.html
+- id: publications
+  label: Prints
+  url: publications.html
+- id: talks
+  label: Talks
+  url: talks.html
+- id: teaching
+  label: Teaching
+  url: teaching.html
+- id: conferences
+  label: Conferences &amp; Workshops
+  url: conferences.html
+- id: undergrad
+  label: Undergrad+
+  url: undergrad.html
+- id: videos
+  label: Paraphernalia
+  url: videos.html

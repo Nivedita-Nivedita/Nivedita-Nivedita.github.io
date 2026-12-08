@@ -1,120 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Nivedita — Publications</title>
-<link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=16" />
-</head>
-<body data-page="publications">
+---
+title: Publications
+heading: Preprints & Publications
+nav: publications
+---
+{% comment %}
+  PREPRINTS & PUBLICATIONS. The papers are in _data/publications.yml,
+  and the "In preparation" line is in _data/in_preparation.yml.
+{% endcomment %}
 
-<header class="site-header">
-  <nav class="nav-bar">
-    <a class="brand" href="index.html">NIVEDITA</a>
-    <button class="nav-toggle" aria-label="Toggle navigation">☰ Menu</button>
-    <ul class="nav-links">
-      <li><a data-page="home" href="index.html">Home</a></li>
-      <li><a data-page="research" href="research.html">Research Interests</a></li>
-      <li><a data-page="publications" href="publications.html">Prints</a></li>
-      <li><a data-page="talks" href="talks.html">Talks</a></li>
-      <li><a data-page="teaching" href="teaching.html">Teaching</a></li>
-      <li><a data-page="conferences" href="conferences.html">Conferences &amp; Workshops</a></li>
-      <li><a data-page="undergrad" href="undergrad.html">Undergrad+</a></li>
-      <li><a data-page="videos" href="videos.html">Paraphernalia</a></li>
-    </ul>
-  </nav>
-</header>
-
-<section class="hero hero--page hero--tall hero--publications">
   <div class="container">
-    <h1>Preprints &amp; Publications</h1>
-  </div>
-</section>
-
-<main>
-  <div class="container">
-    <h2>Mathematics</h2>
-
-    <p class="section-intro"><strong>In preparation:</strong> <em>Bicommutant Categories from Conformal Nets</em> (with <a href="http://andreghenriques.com" target="_blank" rel="noopener">André Henriques</a>); <em>Smooth Bordism Category with Topological Defects of all Codimensions as an n-uple Segal Space</em> (with <a href="https://sites.google.com/view/severinbunk/" target="_blank" rel="noopener">Severin Bunk</a>); <em>String Calculus for Bicommutant Categories</em> (with <a href="https://people.maths.ox.ac.uk/limg/index.html" target="_blank" rel="noopener">Glen Lim</a>).</p>
-
+{%- for section in site.data.publications %}
+    <h2>{{ section.heading }}</h2>
+    {% if forloop.first and site.data.in_preparation.size > 0 %}
+    <p class="section-intro"><strong>In preparation:</strong>
+      {%- for paper in site.data.in_preparation %} <em>{{ paper.title }}</em> (with {% include markdown.html text=paper.with inline=true %}){% if forloop.last %}.{% else %};{% endif %}{% endfor %}</p>
+    {% endif %}
     <ul class="entry-list">
-      <li>
-        <span class="entry-title">Complete W*-categories</span>
-        <span class="entry-meta">With <a href="http://andreghenriques.com" target="_blank" rel="noopener">André Henriques</a> and Dave Penneys. November 2024. Submitted.</span>
-        <div class="entry-links"><a href="https://arxiv.org/abs/2411.01678" target="_blank" rel="noopener">arXiv:2411.01678 [math.OA]</a></div>
-      </li>
-      <li>
-        <span class="entry-title">Dagger n-categories</span>
-        <span class="entry-meta">With G. Ferrer, B. Hungar, T. Johnson-Freyd, C. Krulewski, L. Müller, D. Penneys, D. Reutter, C. Scheimbauer, L. Stehouwer, and C. Vuppulury. March 2024. Submitted.</span>
-        <div class="entry-links"><a href="https://arxiv.org/abs/2403.01651" target="_blank" rel="noopener">arXiv:2403.01651 [math.CT]</a></div>
-      </li>
-      <li>
-        <span class="entry-title">Higher Tensor Categories and their Extensions: Notes from the Scottish Talbot on Algebra and Topology</span>
-        <span class="entry-meta">With D. Andrade, J. Bierent, J. Brown, T. Caba, M. Cellot, J. Davies, A. D. Meunier, J. Gröne, B. Haïoun, A. Hofstetter, T. Johnson-Freyd, D. Jordan, T. Kammermeier, P. Kinnear, C. Krulewski, T. Lagiotis, L. Liu, A. Marín Salvador, D. Reutter, L. Riva, I. Romaidis, J. Romo, S. Sanford, M. Tagaris, D. Teixeira, J. van Dyke, M. Vancraeynest, C. Vuppulury, M. Yu, and M. Zetto. September 2025. Contribution to lecture notes.</span>
-        <div class="entry-links"><a href="https://arxiv.org/abs/2509.10636" target="_blank" rel="noopener">arXiv:2509.10636 [math.QA]</a></div>
-      </li>
+    {%- for paper in section.papers %}
+      {% include entry.html title=paper.title url=paper.url meta=paper.details links=paper.links %}
+    {%- endfor %}
     </ul>
-
-    <h2>Condensed Matter Theory</h2>
-    <ul class="entry-list">
-      <li>
-        <span class="entry-title">Revisiting the Topological Classification of Defects in Crystals</span>
-        <span class="entry-meta">With Anurag Gupta. June 2021.</span>
-        <div class="entry-links"><a href="https://arxiv.org/abs/2106.06699" target="_blank" rel="noopener">arXiv:2106.06699 [math-ph]</a></div>
-      </li>
-      <li>
-        <span class="entry-title">Spectral Form Factors of Clean and Random Quantum Ising Chains</span>
-        <span class="entry-meta">With Henry Shackleton and Subir Sachdev. Physical Review E, Vol. 101, Iss. 4 — April 2020.</span>
-        <div class="entry-links">
-          <a href="https://journals.aps.org/pre/abstract/10.1103/PhysRevE.101.042136" target="_blank" rel="noopener">Physical Review E</a>
-          <a href="https://arxiv.org/abs/2001.06732" target="_blank" rel="noopener">arXiv:2001.06732 [cond-mat.str-el]</a>
-        </div>
-      </li>
-    </ul>
-
-    <h2>Cognitive Science</h2>
-    <ul class="entry-list">
-      <li>
-        <span class="entry-title">Interpersonal Heart Rate Synchrony Predicts Effective Information Processing in a Naturalistic Group Decision-Making Task</span>
-        <span class="entry-meta">With K. M. Sharika, Swarag Thaikkandi, and Michael L. Platt. PNAS, Vol. 121, No. 21, May 21 2024. I contributed to the data analysis of time-series using Multidimensional Recurrence Quantification Analysis (MdRQA).</span>
-        <div class="entry-links"><a href="https://www.pnas.org/doi/10.1073/pnas.2313801121" target="_blank" rel="noopener">PNAS</a></div>
-      </li>
-      <li>
-        <span class="entry-title">Subliminal Priming of Effect Increases Sense of Authorship</span>
-        <span class="entry-meta">With DevPriya Kumar. 6th Annual Conference of Cognitive Science, 10–12 December 2019, BITS Pilani, K. K. Birla Goa Campus. Conference Proceedings, p. 35–38. This was a preliminary study on a small sample, conducted as part of undergraduate psychology coursework and not pursued further by me; related work on sense of agency continues at the Perception Action Cognition Lab, IIT Kanpur.</span>
-        <div class="entry-links">
-          <a href="https://drive.google.com/file/d/13gcTFUNg_2jA3sokOXv2f0U1D8xd-hkS/view" target="_blank" rel="noopener">Conference proceedings</a>
-          <a href="https://sites.google.com/view/devpriya-kumar/home" target="_blank" rel="noopener">Perception Action Cognition Lab, IIT Kanpur</a>
-        </div>
-      </li>
-    </ul>
-
+{% endfor %}
   </div>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p>&copy; <span id="year"></span> Nivedita &middot; <button type="button" class="link-button" data-open-contact>Contact</button></p>
-  </div>
-</footer>
-
-<dialog id="contact-dialog" class="contact-dialog">
-  <form method="dialog" class="contact-dialog-inner">
-    <button type="submit" class="dialog-close" aria-label="Close">&times;</button>
-    <h2>Get in Touch</h2>
-    <p>The best way to reach me is by email:</p>
-    <p class="contact-email"><a href="mailto:nivedita@perimeterinstitute.ca">nivedita@perimeterinstitute.ca</a></p>
-    <div class="contact-social">
-      <a href="https://www.linkedin.com/in/niveditanivedita/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon-link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16.5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="currentColor">in</text></svg></a>
-      <a href="https://www.instagram.com/vijnivedita/" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon-link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></a>
-    </div>
-  </form>
-</dialog>
-
-<script src="assets/js/main.js?v=2"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
-</html>

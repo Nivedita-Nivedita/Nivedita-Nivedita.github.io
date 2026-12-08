@@ -1,0 +1,9 @@
+{%- comment -%}
+  Turns Markdown text into HTML.
+  Use inline=true for a single line that should not be wrapped in a paragraph.
+{%- endcomment -%}
+{%- if include.inline -%}
+{{ include.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+{%- else -%}
+{{ include.text | markdownify }}
+{%- endif -%}

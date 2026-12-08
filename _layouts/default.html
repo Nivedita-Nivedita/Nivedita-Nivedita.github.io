@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{{ site.title }} — {{ page.title | escape }}</title>
+{%- if page.description %}
+<meta name="description" content="{{ page.description | escape }}" />
+{%- endif %}
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v={{ site.css_version }}" />
+</head>
+<body data-page="{{ page.nav }}">
+
+{% include header.html %}
+
+{% if page.nav == "home" -%}
+<section class="hero hero--home">
+{%- else -%}
+<section class="hero hero--page{% unless page.short_banner %} hero--tall{% endunless %} hero--{{ page.nav }}">
+{%- endif %}
+  <div class="container">
+    <h1>{{ page.heading | default: page.title | escape }}</h1>
+  </div>
+</section>
+
+<main>
+{%- comment -%} Every web link and file link in the page content opens in a new tab. {%- endcomment -%}
+{{ content | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' | replace: '<a href="assets/', '<a target="_blank" rel="noopener" href="assets/' }}
+</main>
+{% if page.quote %}
+<div class="page-footnotes">
+  <div class="container">
+    <p>&ldquo;{{ page.quote.text }}&rdquo;{{ page.quote.mark }} &mdash; {{ page.quote.author }}, <cite>{{ page.quote.source }}</cite> ({{ page.quote.year }})</p>
+    {%- if page.quote.note %}
+    <p>{{ page.quote.note }}</p>
+    {%- endif %}
+  </div>
+</div>
+{% endif %}
+{% include footer.html %}
+
+<script src="assets/js/main.js?v=2"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+{%- for script in page.scripts %}
+<script src="{{ script }}"></script>
+{%- endfor %}
+</body>
+</html>

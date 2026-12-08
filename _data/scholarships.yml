@@ -1,0 +1,25 @@
+# SCHOLARSHIPS — the first list on the Paraphernalia page.
+#   title, url (optional), details (optional grey text)
+
+- title: Cecil King Travel Scholarship
+  url: https://www.lms.ac.uk/prizes/cecil-king-travel-scholarship
+  details: London Mathematical Society (during PhD, for UK-based students)
+
+- title: Prize Scholarship
+  url: https://www.merton.ox.ac.uk/graduate-study-prize-scholars
+  details: Merton College (for Merton College graduate students)
+
+- title: James Buckee Scholarship
+  url: http://merton.physics.ox.ac.uk/gradscholars.html
+  details: Merton College (for PhD funding in Theoretical Physics)
+
+- title: Director's Gold Medal
+  url: https://www.iitk.ac.in/sspc/sspc-convocation-awards
+  details: IIT Kanpur — for various Convocation Awards (nominated at the end of degree)
+
+- title: Bhagwani Devi Maheswari Gold Medal
+  details: IIT Kanpur (for graduating students)
+
+- title: SN Bose Travel Scholarship
+  url: https://iusstf.org/s-n-bose-scholars-program
+  details: During undergraduate degree, to travel to the US for a research internship

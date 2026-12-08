@@ -1,0 +1,17 @@
+{%- comment -%}
+  One item in a list (a talk, paper, conference, video, ...).
+  Parameters: title, url (optional, makes the title a link), tag (optional label in front),
+              meta (optional grey line, Markdown allowed), links (optional "Label: address" list).
+{%- endcomment -%}
+<li>
+  {%- if include.tag %}<span class="tag speaker">{{ include.tag }}</span>{% endif -%}
+  <span class="entry-title">{% if include.url %}<a href="{{ include.url }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}</span>
+  {%- if include.meta %}<span class="entry-meta">{% include markdown.html text=include.meta inline=true %}</span>{% endif %}
+  {%- if include.links %}
+  <div class="entry-links">
+    {%- for link in include.links %}
+    <a href="{{ link[1] }}">{{ link[0] }}</a>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+</li>

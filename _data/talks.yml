@@ -1,0 +1,255 @@
+# TALKS — shown on the Talks page, grouped by year, newest first.
+# To add a talk, copy one of the blocks below and paste it at the top of the right year.
+#   title:  the talk title
+#   date:   e.g. July 2026
+#   where:  the venue. Make a link like this: [Seminar name](https://link)
+#   links:  optional. One line per link, "Label: address". Put PDFs in assets/files/talks/
+# A new year? Copy a whole "- year:" block and put it at the top.
+
+- year: '2026'
+  talks:
+    - title: The Category of Solitonic Representations of Conformal Nets
+      date: July 2026
+      where: Quasicrystals in Fundamental Physics, ICMS Edinburgh
+
+    - title: Constructing Fully Extended 2d Chiral CFTs
+      date: June 2026
+      where: Global Categorical Symmetries 2026, Institut Henri Poincaré, Paris
+      links:
+        Slides: https://indico.math.cnrs.fr/event/14721/contributions/15954/attachments/6609/11692/Slides%20GCS_Nivedita%20.pdf
+
+    - title: Constructing 0- and 1-dimensional part of Segal Chiral CFTs
+      date: May 2026
+      where: '[Topology Seminar, University of Oxford](https://www.maths.ox.ac.uk/node/81189)'
+
+    - title: 'Higher Operator Algebraic Structures: Categorified Analogues of Hilbert Spaces and von Neumann Algebras'
+      date: May 2026
+      where: '[Higher Differential Geometry](https://www.wiko-greifswald.de/en/registrations/higher-differential-geometry/), Greifswald'
+
+    - title: Segal and co-Segal Nature of Bordism Categories with Topological Defects
+      date: May 2026
+      where: Diagrammatic Math Club (organised by Chris Douglas)
+
+    - title: Conformal Nets to Unitary VOAs and Back, Following [CKLW18] (VOAs → Conformal Nets) and [HT25] (Conformal Nets → VOAs)
+      date: Trinity Term 2026
+      where: Topology Advanced Class on Conformal Nets and Chiral CFTs, Oxford
+
+    - title: Higher Categorical Analogues of Functional Analytic Structures
+      date: April 2026
+      where: York Mathematical Physics Seminar, University of York
+
+    - title: Fully Extended Segal Unitary Chiral CFTs from Conformal Nets
+      date: January 2026
+      where: '[Geometric and Category-Theoretic Approaches to Conformal Field Theory](https://www.birs.ca/events/2026/5-day-workshops/26w5536/schedule), CMI–BIRS Workshop'
+
+    - title: Category Theoretic Methods in QFT
+      date: January 2026
+      where: '[Women at the Intersection of Mathematics and Theoretical Physics (WIMP)](https://www.icts.res.in/discussion-meeting/WIMP), ICTS, Bangalore'
+      links:
+        Video: https://www.youtube.com/live/kBxXGiGZdlE?si=t1aKGA_GmT7aiQ-v
+
+- year: '2025'
+  talks:
+    - title: Functorial Chiral Conformal Field Theory
+      date: December 2025
+      where: '[Algebra and Topology Seminar, University of Copenhagen](https://www.math.ku.dk/english/calendar/events/algebratopology-seminar-15122025.2/)'
+
+    - title: Functorial Description of Chiral CFTs
+      date: November 2025
+      where: '[Research Seminar Algebra / Geometrie / Topologie](https://math-inf.uni-greifswald.de/en/research/algebra-geometry-and-topology/research-seminar-algebra-/-geometrie-/-topologie/), Universität Greifswald'
+
+    - title: Categories for the Working Physicist; Chiral Conformal Field Theory
+      date: August 2025
+      where: High Energy Physics and String Theory Seminar, IIT Kanpur — two talks
+
+    - title: '''Categorifying'' von Neumann Algebras and their Modules'
+      date: October 2025
+      where: '[Journées de topologie quantique](https://abrochier.org/jdtq.html), Paris'
+
+    - title: Bicommutant Categories from Conformal Nets
+      date: September 2025
+      where: '[Operator Algebras and Mathematical Physics](https://icms.ac.uk/activities/workshop/oamp/), ICMS, Edinburgh'
+      links:
+        Recording: https://youtu.be/s456cgd6zOE?si=kBnx9I3LSx392UFU
+
+    - title: My Favourite Things
+      date: September 2025
+      where: '[Higher Structures: Recent Developments and Applications](https://www.math.uni-hamburg.de/home/dyckerhoff/HigherStructuresWorkshop2025/), Hamburg'
+      links:
+        Slides: assets/files/talks/2025-09-my-favourite-things-slides.pdf
+
+    - title: (Solitonic) Representation Categories of Conformal Nets
+      date: May 2025
+      where: '[LMS South West and South Wales Regional Meeting and Workshop 2025](https://sites.google.com/view/lmsswswrmw2025/), Cardiff'
+
+    - title: Bicommutant Categories from Conformal Nets
+      date: April 2025
+      where: '[Texas Tech Topology and Geometry Seminar](https://dmitripavlov.org/geometry)'
+
+    - title: Chiral Conformal Field Theories
+      date: April 2025
+      where: '[SEMPS (South East Mathematical Physics Seminar)](https://www.kent.ac.uk/smsas/personal/tcd/webpages/MP/semps.htm), funded by LMS, University of Hertfordshire'
+
+    - title: Chiral Conformal Field Theories
+      date: March 2025
+      where: '[Geometry and Mathematical Physics Seminar, University of Birmingham](https://www.birmingham.ac.uk/research/activity/mathematics/geometry-mathematical-physics/geometry-seminar)'
+      links:
+        Notes: assets/files/talks/2025-03-chiral-cfts-birmingham-notes.pdf
+
+    - title: Functorial Field Theories
+      date: March 2025
+      where: '[Oxford Women and Non-Binary People in Mathematics Day](https://www.oxwomeninmaths.co.uk/home), Pathways to Progress, Oxford'
+
+    - title: Models for 2-Hilb and 3-Hilb, W*-Categories and Bicommutant Categories
+      date: February 2025
+      where: '[European Quantum Algebra Lectures (EQuAL)](https://sites.google.com/view/equalseminar/home) (online)'
+
+    - title: Bicommutant Categories from Conformal Nets
+      date: January 2025
+      where: University of Oxford, Functional Analysis Seminar
+      links:
+        Abstract: https://www.maths.ox.ac.uk/node/69925
+
+- year: '2024'
+  talks:
+    - title: W*-Categories, Bicommutant Categories and Solitons from Conformal Nets
+      date: 2024 (exact date not listed)
+      where: Geometry, Algebra, Mathematical Physics and Topology Seminar, Cardiff University
+      links:
+        Plan: assets/files/talks/2024-cardiff-wstar-bicommutant-plan.pdf
+
+    - title: Towards Models for 2-Hilb and 3-Hilb as Targets for Functorial Field Theories
+      date: November 2024
+      where: '[University of Hertfordshire, Mathematics and Theoretical Physics Seminar](https://hertsmathphys.github.io/)'
+      links:
+        Slides: assets/files/talks/2024-11-hertfordshire-2hilb-3hilb-slides.pdf
+
+    - title: Pre-factorisation Algebras from Free Field Theories
+      date: October 2024
+      where: Topology Advanced Class on Factorisation Algebras and Factorisation Homology, Oxford — construction of the pre-factorisation algebra associated to a free classical field theory, and its quantisation to the pre-factorisation algebra for the associated free quantum field theory
+      links:
+        Notes: assets/files/talks/2024-10-prefactorisation-algebras-notes.pdf
+
+    - title: Functoriality of Quantum Dimension
+      date: September 2024
+      where: Day 4, Scottish Talbot on Algebra and Topology — Higher Tensor Categories and Extensions, Glenmore, Scotland — based on [Minimal Nondegenerate Extensions](https://arxiv.org/abs/2105.15167)
+      links:
+        Notes: assets/files/talks/2024-09-functoriality-quantum-dimension-notes.pdf
+
+    - title: Naturality of Chern–Weil Forms and Homotopy Theory
+      date: May 2024
+      where: Topology Advanced Class on Smooth Differential Cohomology, Oxford
+      links:
+        Notes: assets/files/talks/2024-05-chern-weil-forms-freedhopkins2013.pdf
+
+    - title: Bicommutant Categories — Definition
+      date: March 2024
+      where: Workshop on New Directions in Conformal Field Theory, Hamburg
+
+    - title: Bicommutant Categories from Conformal Nets
+      date: January 2024
+      where: 'CFT 3 Ways: Integrable, Probabilistic, and Supersymmetric, SwissMAP Research Station, Les Diablerets'
+      links:
+        Outline: assets/files/talks/2024-01-bicommutant-cft3ways-outline.pdf
+
+    - title: Towards Construction of Fully Extended Chiral Conformal Field Theories from Conformal Nets
+      date: January 2024
+      where: AQFTUK, University of Nottingham
+
+- year: '2023'
+  talks:
+    - title: Overview of Von Neumann Algebras, Conformal Nets and their Relation to Unitary VOAs
+      date: November 2023
+      where: OWSM (Oxford Symmetry Meeting)
+      links:
+        Notes: assets/files/talks/2023-11-von-neumann-algebras-owsm-notes.pdf
+
+    - title: Poincaré Duality Revisited in Abstract Six-Functor Formalism
+      date: October 2023
+      where: Topology Advanced Class on Six-Functor Formalism (Scholze), Mathematical Institute, Oxford
+      links:
+        Notes: assets/files/talks/2023-10-poincare-duality-six-functor-notes.pdf
+
+    - title: An (∞, d)-Category of QFTs and Topological Interfaces
+      date: August 2023
+      where: Categorical Symmetries in Quantum Field Theory (School and Workshop), SwissMAP Research Station, Les Diablerets
+
+    - title: Conformal Nets, Functorial CFTs and Defects
+      date: June 2023
+      where: Hausdorff School on TQFTs and their Connections to Representation Theory and Mathematical Physics, Hausdorff Centre for Mathematics, Bonn
+
+    - title: Spans 2
+      date: May 2023
+      where: Topology Advanced Class on the AKSZ Construction of TQFTs, Oxford — showed that each object in the (∞, n)-category of n-fold spans is fully dualisable, and sketched the case of Lagrangian correspondences of shifted symplectic derived stacks; based on [Iterated Spans and Classical Topological Field Theories](https://arxiv.org/abs/1409.0837)
+
+    - title: Introduction to (∞, n)-Categories and Cobordism; Overview of Topological Defects in Field Theories
+      date: March 2023
+      where: Oxford Symmetry Meeting (OWSM)
+      links:
+        Notes: assets/files/talks/2023-03-infty-n-categories-owsm-notes.pdf
+
+- year: '2022'
+  talks:
+    - title: Hopf Algebra Objects and Related Constructions in Tensor Categories
+      date: November 2022
+      where: Topology Advanced Class on Modular Categories and TQFTs Beyond Semisimplicity, Oxford — based on [Extended TQFTs from Non-Semisimple Modular Categories](https://arxiv.org/abs/2103.04724)
+
+    - title: FFRS Construction of RCFT Correlators from TQFT — Construction
+      date: May 2022
+      where: 'Topology Advanced Class on FFRS Construction of RCFT Correlators from TQFT, Oxford — based on [TFT Construction of RCFT Correlators I: Partition Functions](https://arxiv.org/abs/hep-th/0204148)'
+      links:
+        Slides: assets/files/talks/2022-05-ffrs-construction-slides.pdf
+
+- year: '2021'
+  talks:
+    - title: Backprop is a Functor
+      date: December 2021
+      where: 'Ard Louis Research Group, Oxford — based on [Backprop as Functor: A Compositional Perspective on Supervised Learning](https://arxiv.org/abs/1711.10455)'
+
+    - title: Introduction to Categories for Physicists
+      date: December 2021
+      where: Ard Louis Research Group, Oxford — two talks introducing categories and symmetric monoidal categories to physicists
+
+- year: '2020'
+  talks:
+    - title: Super-Symmetric QFT and Integral Modular Functions
+      date: December 2020
+      where: Research Group Jürgen Jost, Max Planck Institute for Mathematics in the Sciences, Leipzig — a version was also given for physicists at IIT Kanpur as part of the course "Introduction to Conformal Field Theory"; based on [Supersymmetric Field Theories and Generalized Cohomology](https://arxiv.org/abs/1108.0189)
+      links:
+        Slides: assets/files/talks/2020-12-sqft-slides.pdf
+        Slides (physicist version): assets/files/talks/2020-12-sqft-slides-physicist-version.pdf
+        Notes (physicist version): assets/files/talks/2020-12-sqft-notes-physicist-version.pdf
+
+    - title: CFT and Elliptic Cohomology
+      date: October 2020
+      where: Indian Institute of Technology Kanpur — given as part of the course "Introduction to Conformal Field Theory"
+      links:
+        Slides: assets/files/talks/2020-10-cft-elliptic-cohomology-slides.pdf
+
+    - title: Entanglement in Topological Quantum Field Theories and Complexity
+      date: June 2020
+      where: Indian Institute of Technology Kanpur — given as part of the course "Quantum Chaos"
+      links:
+        Notes: assets/files/talks/2020-06-entanglement-tqft-complexity-notes.pdf
+
+    - title: 'Statistical Physics Methods in Cognitive Neuroscience: Critical Brain'
+      date: February 2020
+      where: Indian Institute of Technology Kanpur — given as part of the course "Topics in Cognitive Neuroscience"
+      links:
+        Slides: assets/files/talks/2020-02-critical-brain-slides.pdf
+        Notes: assets/files/talks/2020-02-critical-brain-notes.pdf
+
+- year: 2018–2019
+  talks:
+    - title: Gauge Theory and Knots
+      date: December 2019
+      where: Indian Institute of Technology Kanpur
+      links:
+        Slides: assets/files/talks/2019-12-gauge-theory-knots-slides.pdf
+        Detailed Notes: assets/files/talks/2019-12-gauge-theory-knots-detailed-notes.pdf
+
+    - title: Topology and Materials Science
+      date: August 2018
+      where: Indian Institute of Technology Kanpur — popular science talk given in the Department of Materials Science and Engineering
+      links:
+        Slides: assets/files/talks/2018-08-topology-materials-science-slides.pdf

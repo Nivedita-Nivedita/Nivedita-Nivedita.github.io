@@ -1,0 +1,13 @@
+# PAPERS IN PREPARATION — the line at the top of the Prints page, under "Mathematics".
+#   title: the working title
+#   with:  co-authors. Make a link like this: [André Henriques](https://link)
+# When a paper appears, delete it here and add it to publications.yml.
+
+- title: Bicommutant Categories from Conformal Nets
+  with: "[André Henriques](http://andreghenriques.com)"
+
+- title: Smooth Bordism Category with Topological Defects of all Codimensions as an n-uple Segal Space
+  with: "[Severin Bunk](https://sites.google.com/view/severinbunk/)"
+
+- title: String Calculus for Bicommutant Categories
+  with: "[Glen Lim](https://people.maths.ox.ac.uk/limg/index.html)"
