@@ -12,6 +12,13 @@
       url: https://www.esi.ac.at/events/e618/
       date: January 2027
 
+- heading: '2026'
+  events:
+    - tag: Speaker
+      title: Simons Collaboration on Global Categorical Symmetries Annual Pre-Meeting
+      date: November 2026
+      where: Simons Foundation, New York
+
     - tag: Speaker
       title: Quasicrystals in Fundamental Physics
       url: https://icms.ac.uk/activities/workshop/quasicrystals-in-fundamental-physics/
