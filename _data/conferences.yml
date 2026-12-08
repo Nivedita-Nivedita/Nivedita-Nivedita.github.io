@@ -7,10 +7,16 @@
 
 - heading: Upcoming
   events:
+    - title: Cobordisms, Quantum Fields, and Quantum Gravity
+      url: https://www.birs.ca/event/27w5726
+      date: February 2027
+      where: BIRS, Banff
+
     - tag: Speaker
       title: Functional Analysis, Higher Categories and Quantum Field Theory
       url: https://www.esi.ac.at/events/e618/
       date: January 2027
+      where: ESI, Vienna
 
 - heading: '2026'
   events:
