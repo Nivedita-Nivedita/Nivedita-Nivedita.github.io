@@ -427,6 +427,23 @@ dialog.contact-dialog::backdrop {
   gap: 0.35rem;
 }
 
+.swing-button {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0.25rem;
+  margin: 0;
+  cursor: pointer;
+  border-radius: 8px;
+  line-height: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.swing-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
 .swing-svg {
   width: 76px;
   height: auto;
@@ -459,6 +476,38 @@ dialog.contact-dialog::backdrop {
 
 .swing-seat {
   fill: var(--color-accent);
+  transition: filter 0.16s ease;
+}
+
+.swing-widget.is-pushed .swing-seat {
+  filter: brightness(1.15);
+}
+
+.swing-shadow {
+  fill: var(--color-navy);
+  opacity: 0.22;
+}
+
+.swing-mood {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.72rem;
+  color: var(--color-accent);
+  margin: 0;
+  min-height: 1.1em;
+  opacity: 0;
+  transform: translateY(-3px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.swing-mood.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .swing-button { cursor: default; }
+  .swing-mood { display: none; }
 }
 
 .swing-caption {
