@@ -155,7 +155,7 @@ p { margin: 0 0 1em; }
 /* Below this width the full horizontal menu can no longer fit without
    crowding or overflowing, so it collapses into a toggleable menu instead
    of being allowed to force page-level horizontal scroll. */
-@media (max-width: 900px) {
+@media (max-width: 1040px) {
   .nav-toggle { display: inline-block; }
   .nav-bar { flex-wrap: wrap; }
   .nav-links {

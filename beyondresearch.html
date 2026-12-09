@@ -1,0 +1,100 @@
+---
+title: Paraphernalia Beyond Research
+nav: videos
+short_banner: true
+quote:
+  text: "The scientist does not study nature because it is useful to do so. They study it because they take pleasure in it, and they take pleasure in it because it is beautiful."
+  mark: "*"
+  author: Henri Poincaré
+  source: Science and Method
+  year: 1908
+  note: "*Edited to make gender neutral."
+scripts:
+  - https://cdn.jsdelivr.net/npm/suncalc@1.9.0/suncalc.js
+  - assets/js/moon.js?v=3
+---
+{% comment %}
+  PARAPHERNALIA BEYOND RESEARCH. Edit the text below like a normal document.
+  The page lives at n-nivedita.com/beyondresearch (videos.html just forwards here).
+  The lists are in _data/scholarships.yml, _data/podcasts.yml, _data/videos.yml
+  and _data/reading.yml.
+{% endcomment %}
+
+{% capture journey %}
+My class 10 result funnily enough [made the local papers](assets/files/undergrad/misc/icse-topper-newspaper-clip.pdf), which is cute and a little funny to me now.
+
+By the end of my undergraduate degree, I had picked up a very diverse set of interests, ranging from neuroscience to theoretical physics and mathematics. I applied to a range of programmes reflecting that, including Applied Mathematics at Harvard, Theoretical Physics at Oxford, and Mathematics at the Max Planck Institute in Leipzig, and heard back positively. I chose Oxford because the scholarship there was independent of any specific advisor or project, which gave me the flexibility to tailor my own path once I got there, and I eventually moved from Theoretical Physics into Mathematics.
+
+I am on the [Youth Advisory Board of the International Association for Premenstrual Disorders (IAPMD)](https://www.iapmd.org/youth-advisory-board), a nonprofit supporting people affected by premenstrual exacerbation (PME) and related conditions. I'm passionate about destigmatizing PME and related disorders, and about helping students navigate education systems, find meaningful support, redefine success in ways that honour their health, needs, and lived realities, and build systems without cracks.
+{% endcapture %}
+
+{% capture people %}
+Some people working in and around my area, who are familiar with my work: [André Henriques](http://andreghenriques.com), [Chris Douglas](https://christopherleedouglas.com), [Theo Johnson-Freyd](https://categorified.net), [Graeme Segal](https://www.asc.ox.ac.uk/people/dr-graeme-segal), [Konrad Waldorf](http://www.konradwaldorf.de/math/www/), [Matthias Ludewig](https://matthias-ludewig.eu), [Dan Berwick-Evans](https://danbe.web.illinois.edu), [Dmitri Pavlov](https://dmitripavlov.org), [Dave Penneys](https://people.math.osu.edu/penneys.2/), [Mayuko Yamashita](https://www.kurims.kyoto-u.ac.jp/~mayuko/english.html), and [Claudia Scheimbauer](https://www.math.cit.tum.de/algebra/scheimbauer/).
+{% endcapture %}
+
+{% capture other %}
+Some of my favourite writers are [Jorge Luis Borges](https://www.borges.pitt.edu/), [Samuel Beckett](https://research.reading.ac.uk/beckett/bif/), [Franz Kafka](https://de.wikisource.org/wiki/Franz_Kafka), [Albert Camus](https://www.etudes-camusiennes.fr/), [Kahlil Gibran](https://gibrankhalilgibran.org/), [Oscar Wilde](https://oscarwildesociety.co.uk/), [Bertrand Russell](https://russell.humanities.mcmaster.ca/), and [Alexander Grothendieck](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/).
+
+If you want to get lost, go here: [The Library of Babel](https://libraryofbabel.info).
+
+I love hiking and being in the mountains. I also love the moon.
+{% endcapture %}
+
+  <div class="container">
+    <h2>Scholarships</h2>
+    <p class="section-intro">A few scholarships that I received, and highly encourage others to apply for:</p>
+    <ul class="entry-list">
+    {%- for item in site.data.scholarships %}
+      {% include entry.html title=item.title url=item.url meta=item.details %}
+    {%- endfor %}
+    </ul>
+
+    <h2>Journey</h2>
+    {% include markdown.html text=journey %}
+
+    <h2>People in My Field</h2>
+    {% include markdown.html text=people %}
+
+    <h2>Podcasts</h2>
+    <ul class="entry-list">
+    {%- for item in site.data.podcasts %}
+      {% include entry.html title=item.title url=item.url meta=item.details %}
+    {%- endfor %}
+    </ul>
+
+    <h2>YouTube: Talking About (Sometimes PhD Life in) Mathematics</h2>
+    <ul class="entry-list">
+    {%- for item in site.data.videos %}
+      {% include entry.html title=item.title url=item.url meta=item.details %}
+    {%- endfor %}
+    </ul>
+
+    <h2>Other Stuff</h2>
+    {% include markdown.html text=other %}
+
+    <div class="moon-widget" id="moon-widget">
+      <div class="moon-disc" aria-hidden="true">
+        <svg viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="48" class="moon-dark"></circle>
+          <path id="moon-lit-path" class="moon-lit"></path>
+        </svg>
+      </div>
+      <div class="moon-info">
+        <p class="moon-phase-name" id="moon-phase-name">Reading the sky&hellip;</p>
+        <div class="moon-stats">
+          <p class="moon-stat"><span>Illumination</span><span id="moon-illumination">—</span></p>
+          <p class="moon-stat"><span>Moonrise</span><span id="moon-moonrise">—</span></p>
+          <p class="moon-stat"><span>Moonset</span><span id="moon-moonset">—</span></p>
+          <p class="moon-stat"><span>Next Full Moon</span><span id="moon-nextfull">—</span></p>
+        </div>
+        <p class="moon-location" id="moon-location"></p>
+      </div>
+    </div>
+
+    <h2>Reading for AI and Math</h2>
+    <ul class="entry-list">
+    {%- for item in site.data.reading %}
+      {% include entry.html title=item.title url=item.url meta=item.details %}
+    {%- endfor %}
+    </ul>
+  </div>

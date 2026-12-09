@@ -1,0 +1,10 @@
+# PODCASTS — the Podcasts list on the Paraphernalia Beyond Research page.
+#   title, url, details (optional grey text)
+
+- title: Long Conversation / Podcast 1
+  url: https://youtu.be/mtAPjJG-Pck?feature=shared
+  details: Mathematics is for everyone, and my academic journey
+
+- title: Long(er) Conversation / Podcast 2
+  url: https://youtu.be/ZJC_4_KOtyk?feature=shared&t=95
+  details: Quite candid — also addressing Premenstrual Dysphoric Disorder and the role of a good supervisor

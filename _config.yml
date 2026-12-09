@@ -15,7 +15,7 @@ perimeter_article: https://perimeterinstitute.ca/news/nivedita-seeks-bring-mathe
 
 # Bump this number after editing assets/css/style.css,
 # so visitors' browsers fetch the new version.
-css_version: 17
+css_version: 18
 
 # ── Technical settings (no need to touch) ──
 theme: null          # no theme: the site uses its own assets/css/style.css

@@ -1,4 +1,4 @@
-# VIDEOS — the YouTube list on the Paraphernalia page.
+# VIDEOS — the YouTube list on the Paraphernalia Beyond Research page.
 #   title, url, details (optional grey text)
 
 - title: Category Theoretic Methods in QFT
@@ -12,14 +12,6 @@
 - title: Categories for the Working Physicist
   url: https://youtu.be/EGJmoYlufxI?si=lU5saqreuOt5VQ9E
   details: Talk for the Oxford University Physics Society (video and sound quality is a bit meh :\\)
-
-- title: Long Conversation / Podcast 1
-  url: https://youtu.be/mtAPjJG-Pck?feature=shared
-  details: Mathematics is for everyone, and my academic journey
-
-- title: Long(er) Conversation / Podcast
-  url: https://youtu.be/ZJC_4_KOtyk?feature=shared&t=95
-  details: Quite candid — also addressing Premenstrual Dysphoric Disorder and the role of a good supervisor
 
 - title: About PhD Applications
   url: https://youtu.be/rimIauFxtA8?feature=shared

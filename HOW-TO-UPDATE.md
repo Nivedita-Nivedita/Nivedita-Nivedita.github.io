@@ -14,9 +14,9 @@ live in plain text files in the `_data` folder. To add a talk, you add a few lin
 | Conferences & workshops                        | `_data/conferences.yml`                |
 | Teaching                                       | `_data/teaching.yml`                   |
 | Undergrad+ project cards                       | `_data/undergrad.yml`                  |
-| Scholarships / YouTube / Reading lists         | `_data/scholarships.yml`, `_data/videos.yml`, `_data/reading.yml` |
+| Scholarships / Podcasts / YouTube / Reading    | `_data/scholarships.yml`, `_data/podcasts.yml`, `_data/videos.yml`, `_data/reading.yml` |
 | Home page bio                                  | `index.html` (the text between `capture bio` and `endcapture`) |
-| Research text, Journey, Other Stuff, intros    | the page's own file, e.g. `research.html`, `videos.html` |
+| Research text, Journey, Other Stuff, intros    | the page's own file, e.g. `research.html`, `beyondresearch.html` |
 | Quote at the bottom of a page                  | the `quote:` lines at the top of that page's file |
 | Email, LinkedIn, Instagram, CV file            | `_config.yml`                          |
 | Menu (labels and order)                        | `_data/navigation.yml`                 |
